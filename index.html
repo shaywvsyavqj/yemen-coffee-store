@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مقهى البن اليمني — متجر إلكتروني يقدم أجود أنواع البن اليمني الأصيل من مزارع حراز ومطر وخولان وإسماعيل، مع توصيل إلى جميع المحافظات اليمنية والدفع عند الاستلام.">
+  <title>مقهى البن اليمني | أجود أنواع البن اليمني الأصيل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- شريط علوي إعلاني -->
+  <div class="topbar">
+    <p>توصيل مجاني للطلبات التي تبلغ قيمتها 30,000 ريال يمني فأكثر — والدفع عند الاستلام</p>
+  </div>
+
+  <!-- الترويسة وشريط التنقل -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/home" aria-label="مقهى البن اليمني — الصفحة الرئيسية">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+            <ellipse cx="24" cy="24" rx="15" ry="20" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path d="M24 5 C 14 16, 34 32, 24 43" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">مقهى البن اليمني</span>
+          <span class="brand-tagline">أصالة تليق بمذاقك</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#/home" data-nav="home">الرئيسية</a>
+        <a href="#/shop" data-nav="shop">المتجر</a>
+        <a href="#/about" data-nav="about">من نحن</a>
+        <a href="#/contact" data-nav="contact">اتصل بنا</a>
+        <a class="cart-link" href="#/cart" data-nav="cart" aria-label="سلة المشتريات">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L21 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="21" r="1.4" fill="currentColor"/><circle cx="17.5" cy="21" r="1.4" fill="currentColor"/></svg>
+          <span>السلة</span>
+          <span class="cart-count" id="cart-count" aria-label="عدد المنتجات في السلة">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ الصفحة الرئيسية ============ -->
+    <section class="view" id="view-home">
+
+      <div class="hero">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=1800&auto=format&fit=crop" alt="تحضير القهوة اليمنية بعناية في مقهى البن اليمني">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="hero-kicker">من جبال اليمن إلى فنجانك</p>
+          <h1>نكهة البن اليمني الأصيل<br>كما عرفها العالم منذ قرون</h1>
+          <p class="hero-lead">نختار لكم أجود حبوب البن من مزارع حراز ومطر وخولان وإسماعيل، ونحمّصها بعناية لتصلكم طازجة تحمل عبق التاريخ ومذاق الأصالة.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#/shop">تسوّق الآن</a>
+            <a class="btn btn-outline-light" href="#/about">تعرّف على قصتنا</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="trust-strip">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✦</span>
+            <div><strong>حبوب مختارة بعناية</strong><span>من أفضل المزارع اليمنية</span></div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✦</span>
+            <div><strong>تحميص طازج</strong><span>يُحمّص عند الطلب ليصلك عطراً</span></div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✦</span>
+            <div><strong>الدفع عند الاستلام</strong><span>ادفع بعد أن يصلك طلبك</span></div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✦</span>
+            <div><strong>توصيل لجميع المحافظات</strong><span>إلى باب منزلك أينما كنت</span></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="section container">
+        <div class="section-head">
+          <p class="section-kicker">اختيارات عملائنا</p>
+          <h2>المنتجات الأكثر مبيعاً</h2>
+          <p class="section-lead">أصناف نالت ثقة عملائنا وحققت أعلى التقييمات لمذاقها الغني وجودتها الثابتة.</p>
+        </div>
+        <div class="product-grid" id="best-sellers"></div>
+        <div class="section-cta">
+          <a class="btn btn-primary" href="#/shop">تصفّح جميع المنتجات</a>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">لماذا البن اليمني؟</p>
+            <h2>مميزات تجعل بنّنا استثنائياً</h2>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 20 9 8l4 6 3-4 5 10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>مزارع جبلية مرتفعة</h3>
+              <p>يُزرع البن اليمني على مدرجات جبلية شاهقة، فينضج ببطء ويكتسب نكهة مركّزة غنية لا تُضاهى.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <h3>تجفيف طبيعي بالشمس</h3>
+              <p>تُجفّف الثمار كاملة تحت شمس اليمن على الطريقة التقليدية، فتحتفظ بحلاوتها الطبيعية وعبقها المميز.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3c2 3.5 6 5.5 6 10a6 6 0 1 1-12 0c0-4.5 4-6.5 6-10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>نكهة غنية معقّدة</h3>
+              <p>تتداخل في فنجانه نكهات الشوكولاتة والتوابل والفواكه المجففة في توازن نادر يصعب تكراره.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h13v13H6a2 2 0 0 0-2 2Zm0 0a2 2 0 0 0 2 2h13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>إرث عريق منذ قرون</h3>
+              <p>من ميناء المخا انطلق البن اليمني إلى العالم، فحمل اسمه إلى أشهر مقاهي أوروبا والشرق.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-head">
+          <p class="section-kicker">فرص لا تُفوّت</p>
+          <h2>العروض والخصومات</h2>
+          <p class="section-lead">خصومات موسمية على أصناف مختارة، والتوصيل مجاني للطلبات من 30,000 ريال يمني فأكثر.</p>
+        </div>
+        <div class="product-grid" id="offers-grid"></div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">شهادات نعتز بها</p>
+            <h2>آراء عملائنا</h2>
+          </div>
+          <div class="testimonials-grid">
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="التقييم خمس نجوم">★★★★★</div>
+              <blockquote>جرّبت البن الحرازي فوجدته مختلفاً تماماً عن كل ما ذقته من قبل؛ رائحة غنية ومذاق متوازن يليق بضيافة المجالس.</blockquote>
+              <figcaption>أبو أحمد — صنعاء</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="التقييم خمس نجوم">★★★★★</div>
+              <blockquote>القهوة المطحونة وصلتني طازجة تفوح منها رائحة التحميص، والتغليف أنيق والتوصيل سريع. صرت عميلة دائمة.</blockquote>
+              <figcaption>أم سارة — تعز</figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="التقييم خمس نجوم">★★★★★</div>
+              <blockquote>أهديت والدي خلطة المخا الأصيلة فأعادته إلى ذكريات قهوة الأجداد. جودة تستحق كل ريال، والدفع عند الاستلام مريح.</blockquote>
+              <figcaption>محمد الشامي — الحديدة</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container cta-inner">
+          <h2>جاهز لتذوّق الأصالة؟</h2>
+          <p>اطلب اليوم واستمتع بقهوة يمنية فاخرة تصلك أينما كنت، مع الدفع عند الاستلام.</p>
+          <a class="btn btn-gold" href="#/shop">ابدأ التسوّق</a>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ صفحة المتجر ============ -->
+    <section class="view" id="view-shop" hidden>
+      <div class="page-head">
+        <div class="container">
+          <h1>متجرنا</h1>
+          <p>تشكيلة مختارة من أجود أنواع البن اليمني والقهوة الفاخرة، بأوزان تناسب ذوقك واستهلاكك.</p>
+        </div>
+      </div>
+      <div class="container shop-layout">
+        <div class="shop-toolbar">
+          <div class="search-box">
+            <label class="visually-hidden" for="search-input">ابحث عن منتج</label>
+            <input type="search" id="search-input" placeholder="ابحث عن منتج… مثال: حرازي" autocomplete="off">
+          </div>
+          <div class="sort-box">
+            <label for="sort-select">ترتيب المنتجات</label>
+            <select id="sort-select">
+              <option value="default">الترتيب الافتراضي</option>
+              <option value="price-asc">السعر: من الأقل إلى الأعلى</option>
+              <option value="price-desc">السعر: من الأعلى إلى الأقل</option>
+              <option value="rating-desc">الأعلى تقييماً</option>
+            </select>
+          </div>
+        </div>
+        <div class="category-chips" id="category-chips" role="group" aria-label="تصفية المنتجات حسب التصنيف"></div>
+        <p class="results-count" id="results-count" aria-live="polite"></p>
+        <div class="product-grid" id="shop-grid"></div>
+        <div class="empty-state" id="shop-empty" hidden>
+          <p class="empty-title">لا توجد منتجات مطابقة</p>
+          <p>جرّب كلمة بحث مختلفة أو غيّر التصنيف المختار.</p>
+          <button class="btn btn-primary" type="button" data-action="reset-filters">عرض جميع المنتجات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ صفحة تفاصيل المنتج ============ -->
+    <section class="view" id="view-product" hidden>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسار التنقل">
+          <a href="#/home">الرئيسية</a>
+          <span aria-hidden="true">‹</span>
+          <a href="#/shop">المتجر</a>
+          <span aria-hidden="true">‹</span>
+          <span id="breadcrumb-product">تفاصيل المنتج</span>
+        </nav>
+        <div id="product-detail"></div>
+        <section class="section similar-section">
+          <div class="section-head">
+            <h2>منتجات مشابهة</h2>
+          </div>
+          <div class="product-grid" id="similar-grid"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============ سلة المشتريات ============ -->
+    <section class="view" id="view-cart" hidden>
+      <div class="page-head">
+        <div class="container">
+          <h1>سلة المشتريات</h1>
+          <p>راجع منتجاتك وعدّل الكميات قبل إتمام الطلب. تُحفظ سلتك تلقائياً حتى بعد تحديث الصفحة.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="empty-state" id="cart-empty" hidden>
+          <p class="empty-title">سلتك فارغة حالياً</p>
+          <p>لم تضف أي منتج بعد. تصفّح متجرنا واختر قهوتك المفضلة.</p>
+          <a class="btn btn-primary" href="#/shop">الذهاب إلى المتجر</a>
+        </div>
+        <div class="cart-layout" id="cart-layout">
+          <div class="cart-items-wrap">
+            <div id="cart-items"></div>
+            <div class="cart-actions">
+              <a class="btn btn-outline" href="#/shop">متابعة التسوّق</a>
+              <button class="btn btn-danger-outline" type="button" data-action="clear-cart">إفراغ السلة</button>
+            </div>
+          </div>
+          <aside class="summary-card" aria-label="ملخص الطلب">
+            <h2>ملخص الطلب</h2>
+            <div id="cart-summary"></div>
+            <a class="btn btn-gold btn-block" href="#/checkout">إتمام الطلب</a>
+            <p class="summary-note">الدفع عند الاستلام — لا حاجة إلى بطاقة ائتمانية.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ إتمام الطلب ============ -->
+    <section class="view" id="view-checkout" hidden>
+      <div class="page-head">
+        <div class="container">
+          <h1>إتمام الطلب</h1>
+          <p>املأ بياناتك وسنتواصل معك لتأكيد الطلب وترتيب التوصيل.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="empty-state" id="checkout-empty" hidden>
+          <p class="empty-title">لا يمكنك إتمام الطلب وسلتك فارغة</p>
+          <p>أضف منتجاً واحداً على الأقل إلى السلة ثم عد إلى هنا.</p>
+          <a class="btn btn-primary" href="#/shop">الذهاب إلى المتجر</a>
+        </div>
+
+        <div class="checkout-layout" id="checkout-layout">
+          <form class="checkout-form" id="checkout-form" novalidate>
+            <h2>بيانات التوصيل</h2>
+
+            <div class="form-group">
+              <label for="field-name">اسم العميل الكامل <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="field-name" name="name" placeholder="مثال: عبدالله محمد علي" autocomplete="name">
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="field-phone">رقم الهاتف <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="field-phone" name="phone" placeholder="أدخل رقم هاتفك" autocomplete="tel" inputmode="tel">
+                <span class="field-hint">رقم يمني من تسعة أرقام يبدأ بالرقم سبعة، ويمكنك إضافة مفتاح الدولة قبله.</span>
+                <span class="field-error" id="error-phone" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="field-governorate">المحافظة <span class="required" aria-hidden="true">*</span></label>
+                <select id="field-governorate" name="governorate">
+                  <option value="">اختر المحافظة</option>
+                </select>
+                <span class="field-error" id="error-governorate" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="field-city">المدينة أو المنطقة <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="field-city" name="city" placeholder="مثال: مدينة تعز — حي الجمهوري">
+              <span class="field-error" id="error-city" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="field-address">العنوان التفصيلي <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="field-address" name="address" placeholder="الشارع، أقرب معلم، رقم المبنى أو وصف يسهّل الوصول إليك">
+              <span class="field-error" id="error-address" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="field-notes">ملاحظات الطلب <span class="optional">(اختياري)</span></label>
+              <textarea id="field-notes" name="notes" rows="3" placeholder="أي تعليمات إضافية عن التوصيل أو درجة الطحن المفضلة"></textarea>
+            </div>
+
+            <fieldset class="payment-box">
+              <legend>طريقة الدفع</legend>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="cash" checked>
+                <span>
+                  <strong>الدفع عند الاستلام</strong>
+                  <small>تدفع نقداً عند وصول طلبك إليك. هذا المتجر تجريبي، ولا توجد بوابة دفع إلكترونية حقيقية، ولن تُخصم أي مبالغ منك عبر الموقع.</small>
+                </span>
+              </label>
+            </fieldset>
+
+            <button class="btn btn-gold btn-block btn-large" type="submit">تأكيد الطلب</button>
+          </form>
+
+          <aside class="summary-card" aria-label="ملخص طلبك">
+            <h2>ملخص طلبك</h2>
+            <div id="checkout-summary"></div>
+          </aside>
+        </div>
+
+        <div class="order-success" id="order-success" hidden>
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <h2>تم استلام طلبك بنجاح</h2>
+          <p id="order-success-text"></p>
+          <p class="summary-note">تذكير: هذا طلب تجريبي لأغراض العرض، والدفع عند الاستلام، ولن يتم تنفيذ شحنة حقيقية.</p>
+          <a class="btn btn-primary" href="#/shop">متابعة التسوّق</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ من نحن ============ -->
+    <section class="view" id="view-about" hidden>
+      <div class="page-head">
+        <div class="container">
+          <h1>من نحن</h1>
+          <p>حكاية بنٍّ وُلد في جبال اليمن، وسافر من ميناء المخا ليغيّر مذاق العالم.</p>
+        </div>
+      </div>
+      <div class="container about-layout">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=1200&auto=format&fit=crop" alt="أجواء مقهى دافئة تقدّم القهوة اليمنية" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=1200&auto=format&fit=crop" alt="تحضير القهوة بطريقة التقطير اليدوي" loading="lazy">
+        </div>
+        <article class="about-text">
+          <h2>أصل الحكاية</h2>
+          <p>يُعدّ اليمن من أقدم مواطن زراعة البن في العالم، إذ عرفت جباله المدرّجة هذه الشجيرة منذ قرون طويلة، وارتبطت بها طقوس الضيافة والمجالس والأفراح. ومن المزارع المرتفعة في حراز ومطر وخولان وإسماعيل وغيرها، كانت الثمار تُقطف يدوياً وتُجفّف كاملة تحت الشمس على الطريقة التقليدية، فتمنح القهوة حلاوة طبيعية ونكهة مركّزة غنية بالتوابل والشوكولاتة والفواكه المجففة.</p>
+          <h2>من المخا إلى العالم</h2>
+          <p>عبر ميناء المخا على ساحل البحر الأحمر، انطلقت شحنات البن اليمني إلى أسواق الجزيرة العربية وأوروبا، فصار اسم «المخا» مرادفاً للقهوة الفاخرة في لغات كثيرة، وبقيت سمعته حتى اليوم شاهدة على مكانة اليمن في تاريخ القهوة العالمي. وما زالت المدرجات الحجرية التي بناها الأجداد على سفوح الجبال تروي قصة صبر المزارع اليمني وإتقانه.</p>
+          <h2>رسالتنا</h2>
+          <p>وُلد «مقهى البن اليمني» ليقرّب هذا الإرث من بيتك: نتعاون مع مزارعين يمنيين، ونختار أفضل المحاصيل، ونحمّص الحبوب بعناية عند الطلب، ونوصلها إليك طازجة أينما كنت في اليمن، مع الدفع عند الاستلام. هدفنا أن يبقى للبن اليمني حضوره الذي يستحقه، وأن يصل تعب المزارع إلى فنجانك بأمانة وجودة ثابتة.</p>
+          <h2>قيمنا</h2>
+          <ul class="values-list">
+            <li><strong>الأصالة:</strong> نحترم طرق الزراعة والتجفيف التقليدية التي صنعت سمعة البن اليمني.</li>
+            <li><strong>الجودة:</strong> فرز دقيق وتحميص مدروس وتغليف يحفظ العطر والنكهة.</li>
+            <li><strong>الإنصاف:</strong> علاقة عادلة مع المزارعين تقدّر جهدهم وتدعم استمرار المدرجات.</li>
+            <li><strong>الثقة:</strong> أسعار واضحة بالريال اليمني ودفع عند الاستلام بلا مفاجآت.</li>
+          </ul>
+          <a class="btn btn-primary" href="#/shop">اكتشف منتجاتنا</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ اتصل بنا ============ -->
+    <section class="view" id="view-contact" hidden>
+      <div class="page-head">
+        <div class="container">
+          <h1>اتصل بنا</h1>
+          <p>يسعدنا سماعك؛ راسلنا لأي استفسار عن المنتجات أو الطلبات أو التوصيل.</p>
+        </div>
+      </div>
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <div class="contact-card">
+            <h2>بيانات التواصل</h2>
+            <ul class="contact-list">
+              <li>
+                <strong>الهاتف</strong>
+                <span dir="ltr">+967 777 000 000</span>
+                <small>رقم تجريبي لأغراض العرض</small>
+              </li>
+              <li>
+                <strong>البريد الإلكتروني</strong>
+                <span dir="ltr">hello@yemenicoffee.com</span>
+                <small>نرد خلال يوم عمل واحد</small>
+              </li>
+              <li>
+                <strong>موقع المتجر</strong>
+                <span>صنعاء — شارع حدة، اليمن</span>
+                <small>متجر تجريبي؛ التوصيل متاح لجميع المحافظات</small>
+              </li>
+              <li>
+                <strong>ساعات العمل</strong>
+                <span>من السبت إلى الخميس، من التاسعة صباحاً حتى التاسعة مساءً</span>
+              </li>
+            </ul>
+            <h3>تابعنا على منصات التواصل</h3>
+            <div class="social-row">
+              <button class="social-btn" type="button" data-action="social" data-name="فيسبوك">فيسبوك</button>
+              <button class="social-btn" type="button" data-action="social" data-name="إنستغرام">إنستغرام</button>
+              <button class="social-btn" type="button" data-action="social" data-name="واتساب">واتساب</button>
+              <button class="social-btn" type="button" data-action="social" data-name="منصة إكس">منصة إكس</button>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h2>أرسل لنا رسالة</h2>
+          <div class="form-group">
+            <label for="contact-name">الاسم الكامل <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="contact-name" name="name" placeholder="أدخل اسمك الكامل" autocomplete="name">
+            <span class="field-error" id="error-contact-name" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">البريد الإلكتروني <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="contact-email" name="email" placeholder="أدخل بريدك الإلكتروني" autocomplete="email">
+            <span class="field-error" id="error-contact-email" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="contact-subject">موضوع الرسالة <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="contact-subject" name="subject" placeholder="مثال: استفسار عن التوصيل إلى محافظتي">
+            <span class="field-error" id="error-contact-subject" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">نص الرسالة <span class="required" aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="اكتب رسالتك هنا…"></textarea>
+            <span class="field-error" id="error-contact-message" role="alert"></span>
+          </div>
+          <button class="btn btn-gold btn-block btn-large" type="submit">إرسال الرسالة</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <p class="footer-brand">مقهى البن اليمني</p>
+        <p>متجر يمني يقدم أجود أنواع البن الأصيل من المزارع الجبلية إلى فنجانك، مع تحميص طازج وتوصيل لجميع المحافظات والدفع عند الاستلام.</p>
+      </div>
+      <nav class="footer-col" aria-label="روابط سريعة">
+        <h2>روابط سريعة</h2>
+        <a href="#/home">الرئيسية</a>
+        <a href="#/shop">المتجر</a>
+        <a href="#/cart">سلة المشتريات</a>
+        <a href="#/checkout">إتمام الطلب</a>
+        <a href="#/about">من نحن</a>
+        <a href="#/contact">اتصل بنا</a>
+      </nav>
+      <div class="footer-col">
+        <h2>معلومات التواصل</h2>
+        <p>صنعاء — شارع حدة، اليمن</p>
+        <p><span dir="ltr">+967 777 000 000</span> <small>(رقم تجريبي)</small></p>
+        <p dir="ltr" class="footer-email">hello@yemenicoffee.com</p>
+        <div class="social-row">
+          <button class="social-btn" type="button" data-action="social" data-name="فيسبوك">فيسبوك</button>
+          <button class="social-btn" type="button" data-action="social" data-name="إنستغرام">إنستغرام</button>
+          <button class="social-btn" type="button" data-action="social" data-name="واتساب">واتساب</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© مقهى البن اليمني — جميع الحقوق محفوظة. متجر تجريبي لأغراض العرض، والدفع عند الاستلام.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- تنبيهات -->
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
